@@ -1,2 +1,2 @@
 # DSA problems 
-discussed DSA problems with the legend om apar 😎
+discussed DSA problems with the legend om apar 😎!
