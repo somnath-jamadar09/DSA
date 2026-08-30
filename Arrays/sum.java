@@ -52,8 +52,5 @@ public class sum{
             }
         }
 
-
-
-
     }
 }
